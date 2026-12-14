@@ -1,0 +1,2 @@
+prompt: Two AI-generated cafe chalkboards side by side, both headed SHIPPED. The left one, which took 52 minutes, is filled with a nonsense menu. The right one, which took 82 seconds, has a few lines of scribbled gibberish.
+model: flux_2_klein_4b_q6p.ckpt  size: 1536x896  extra: --seed 2 --image chalkboard/bitmap/seed2.png --strength 1.0  time: 111s

@@ -1,0 +1,2 @@
+prompt: Change the heading on both chalkboards from IMGEN WORKS to SHIPPED. Keep everything else exactly the same.
+model: flux_2_klein_4b_q6p.ckpt  size: 1536x896  extra: --seed 2 --image chalkboard/bitmap/seed2.png --strength 1.0  time: 298s

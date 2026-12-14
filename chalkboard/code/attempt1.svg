@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="896" viewBox="0 0 1536 896">
+  <defs>
+    <filter id="chalk" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/>
+    </filter>
+    <filter id="dust">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="8"/>
+      <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/>
+    </filter>
+    <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a4f2b"/><stop offset="1" stop-color="#4e301a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1536" height="896" fill="#d9cdb8"/>
+  <!-- left board -->
+  <g>
+    <rect x="48" y="56" width="700" height="784" rx="10" fill="url(#wood)"/>
+    <rect x="76" y="84" width="644" height="728" fill="#24302b"/>
+    <rect x="76" y="84" width="644" height="728" filter="url(#dust)"/>
+    <g fill="#f1efe6" font-family="Chalkboard SE, Chalkduster, Marker Felt, cursive" filter="url(#chalk)">
+      <text x="398" y="170" font-size="64" text-anchor="middle" font-weight="bold">IMGEN WORKS</text>
+      <line x1="150" y1="196" x2="646" y2="196" stroke="#f1efe6" stroke-width="3"/>
+      <g font-size="32">
+        <text x="120" y="268">Fluffed Toastle Grumbo</text><text x="676" y="268" text-anchor="end">7.40</text>
+        <text x="120" y="328">Espressy Lattenburg</text><text x="676" y="328" text-anchor="end">4.25</text>
+        <text x="120" y="388">Croissand w/ Jamble</text><text x="676" y="388" text-anchor="end">3.90</text>
+        <text x="120" y="448">Soupe du Wednsday</text><text x="676" y="448" text-anchor="end">6.15</text>
+        <text x="120" y="508">Moccachino Frappé Pie</text><text x="676" y="508" text-anchor="end">5.00</text>
+        <text x="120" y="568">Avocadough Bagelette</text><text x="676" y="568" text-anchor="end">8.75</text>
+        <text x="120" y="628">Tea (Hot, Probably)</text><text x="676" y="628" text-anchor="end">2.30</text>
+        <text x="120" y="688">Muffun of the Daye</text><text x="676" y="688" text-anchor="end">3.10</text>
+      </g>
+      <text x="398" y="772" font-size="30" text-anchor="middle" fill="#f3d27a">took 52 minutes</text>
+    </g>
+  </g>
+  <!-- right board -->
+  <g>
+    <rect x="788" y="56" width="700" height="784" rx="10" fill="url(#wood)"/>
+    <rect x="816" y="84" width="644" height="728" fill="#24302b"/>
+    <rect x="816" y="84" width="644" height="728" filter="url(#dust)"/>
+    <g fill="#f1efe6" stroke="#f1efe6" font-family="Chalkboard SE, Chalkduster, Marker Felt, cursive" filter="url(#chalk)">
+      <text x="1138" y="170" font-size="64" text-anchor="middle" font-weight="bold" stroke="none">IMGEN WORKS</text>
+      <line x1="890" y1="196" x2="1386" y2="196" stroke-width="3"/>
+      <g fill="none" stroke-width="4" stroke-linecap="round">
+        <path d="M880 290 q20 -24 40 0 t40 0 q14 -30 34 -4 l20 10 q24 -26 46 2 t44 -6 q18 18 40 -10"/>
+        <path d="M880 370 q30 -20 52 6 t36 -8 l14 18 q22 -30 50 -2 q20 14 36 -10"/>
+        <path d="M880 450 q18 -28 44 -2 t50 4 q12 -22 30 2 q26 20 44 -14 t40 8"/>
+        <path d="M880 530 q24 -18 40 4 l22 -12 q16 24 36 0"/>
+      </g>
+      <text x="1138" y="772" font-size="30" text-anchor="middle" fill="#f3d27a" stroke="none">took 82 seconds</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+Models directory: ~/Models/drawthings
+
+[1A[KStarting... [ ] 0  %
+[1A[KProcessing... [ ] 6  %
+[1A[KProcessing... [ ] 16 %
+[1A[KProcessing... [ ] 16 %
+[1A[KSampling... 1 / 3 [ ] 16 %
+[1A[KSampling... 2 / 3 [ ] 38 %
+[1A[KSampling... 3 / 3 [█] 59 %
+[1A[KFinishing... [█] 80 %
+[1A[KFinishing... [█] 100%
+[1A[KGenerated [█] 100%
+Wrote: ~/code/cover-experiment/chalkboard/edit/bitmap-img2img-0.9.png
+Generation timing:
+  Total generation time (including model loading): 119.31 s
+  Sampling step time (3 step(s)): avg 26.06 s, median 32.00 s
+imgen: 126s
+chalkboard/edit/bitmap-img2img-0.9.png

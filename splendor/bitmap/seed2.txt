@@ -1,0 +1,2 @@
+prompt: Hands of several players around a wooden table at game night, with stacks of colored poker chips topped with small gems in the center and rows of illustrated cards laid out around them.
+model: flux_2_klein_4b_q6p.ckpt  size: 1536x896  extra: --seed 2  time: 57s

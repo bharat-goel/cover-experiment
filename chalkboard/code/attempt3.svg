@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="896" viewBox="0 0 1536 896">
+  <defs>
+    <filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="1.8"/></filter>
+    <filter id="smudge"><feGaussianBlur stdDeviation="18"/></filter>
+    <pattern id="brick" width="96" height="48" patternUnits="userSpaceOnUse">
+      <rect width="96" height="48" fill="#a4553b"/>
+      <path d="M0 0H96M0 24H96M48 0V24M0 24V48M96 24V48" stroke="#8a4430" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect width="1536" height="896" fill="url(#brick)"/>
+  <!-- two A-frame boards -->
+  <g id="L">
+    <rect x="96" y="60" width="620" height="740" rx="14" fill="#3b2614"/>
+    <rect x="120" y="84" width="572" height="692" fill="#202826"/>
+    <ellipse cx="420" cy="460" rx="220" ry="180" fill="#ffffff" opacity="0.05" filter="url(#smudge)"/>
+    <line x1="150" y1="800" x2="120" y2="870" stroke="#3b2614" stroke-width="16"/>
+    <line x1="662" y1="800" x2="692" y2="870" stroke="#3b2614" stroke-width="16"/>
+  </g>
+  <g id="R">
+    <rect x="820" y="60" width="620" height="740" rx="14" fill="#3b2614"/>
+    <rect x="844" y="84" width="572" height="692" fill="#202826"/>
+    <ellipse cx="1130" cy="460" rx="220" ry="180" fill="#ffffff" opacity="0.05" filter="url(#smudge)"/>
+    <line x1="874" y1="800" x2="844" y2="870" stroke="#3b2614" stroke-width="16"/>
+    <line x1="1386" y1="800" x2="1416" y2="870" stroke="#3b2614" stroke-width="16"/>
+  </g>
+  <g fill="#f4f1e7" font-family="Marker Felt, Chalkboard SE, cursive" filter="url(#chalk)">
+    <text x="406" y="164" font-size="60" text-anchor="middle">IMGEN WORKS</text>
+    <path d="M176 190 H636" stroke="#f4f1e7" stroke-width="3" stroke-dasharray="14 8"/>
+    <g font-size="28">
+      <text x="160" y="250">Latte Oblongata</text><text x="652" y="250" text-anchor="end">$4</text>
+      <text x="160" y="300">Bagel Bagel Bagel</text><text x="652" y="300" text-anchor="end">$3</text>
+      <text x="160" y="350">Cold Brew (Warm)</text><text x="652" y="350" text-anchor="end">$5</text>
+      <text x="160" y="400">Toast, Pre-Burnt</text><text x="652" y="400" text-anchor="end">$2</text>
+      <text x="160" y="450">Frittata Frappata</text><text x="652" y="450" text-anchor="end">$7</text>
+      <text x="160" y="500">Oatmilk Oatmeal Oat</text><text x="652" y="500" text-anchor="end">$6</text>
+      <text x="160" y="550">Soup of Yesterweek</text><text x="652" y="550" text-anchor="end">$6</text>
+      <text x="160" y="600">Croissant-ish</text><text x="652" y="600" text-anchor="end">$4</text>
+      <text x="160" y="650">Muffin, Abstract</text><text x="652" y="650" text-anchor="end">$3</text>
+    </g>
+    <text x="406" y="742" font-size="30" text-anchor="middle" fill="#9fd8c4">52 min</text>
+    <text x="1130" y="164" font-size="60" text-anchor="middle">IMGEN WORKS</text>
+    <path d="M900 190 H1360" stroke="#f4f1e7" stroke-width="3" stroke-dasharray="14 8"/>
+    <g fill="none" stroke="#f4f1e7" stroke-width="4" stroke-linecap="round">
+      <path d="M890 300 l18 -22 l14 26 l20 -30 l12 24 l26 -18 l18 22 l30 -26 l16 20"/>
+      <path d="M890 380 q40 -40 70 0 q20 22 44 -6 q30 -30 56 4"/>
+      <path d="M890 460 l30 -16 l22 20 l34 -24 l20 18"/>
+    </g>
+    <text x="1130" y="742" font-size="30" text-anchor="middle" fill="#9fd8c4">82 sec</text>
+  </g>
+</svg>

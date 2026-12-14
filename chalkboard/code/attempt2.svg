@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="896" viewBox="0 0 1536 896">
+  <defs>
+    <filter id="rough"><feTurbulence type="turbulence" baseFrequency="0.6" numOctaves="1" seed="11"/><feDisplacementMap in="SourceGraphic" scale="2.5"/></filter>
+    <radialGradient id="board" cx="0.5" cy="0.45" r="0.75"><stop offset="0" stop-color="#2f3a35"/><stop offset="1" stop-color="#1b2320"/></radialGradient>
+  </defs>
+  <!-- cafe wall -->
+  <rect width="1536" height="896" fill="#efe6d6"/>
+  <g stroke="#e2d6c1" stroke-width="2">
+    <line x1="0" y1="120" x2="1536" y2="120"/><line x1="0" y1="240" x2="1536" y2="240"/><line x1="0" y1="360" x2="1536" y2="360"/>
+    <line x1="0" y1="480" x2="1536" y2="480"/><line x1="0" y1="600" x2="1536" y2="600"/><line x1="0" y1="720" x2="1536" y2="720"/>
+  </g>
+  <g font-family="Chalkduster, Chalkboard SE, cursive" fill="#f5f2e8">
+    <!-- left: 52 minutes, dense nonsense menu -->
+    <rect x="70" y="70" width="660" height="756" rx="6" fill="#5b3a20"/>
+    <rect x="92" y="92" width="616" height="712" fill="url(#board)"/>
+    <g filter="url(#rough)">
+      <text x="400" y="168" font-size="58" text-anchor="middle">IMGEN WORKS</text>
+      <text x="400" y="214" font-size="22" text-anchor="middle" opacity="0.8">~ todays spesh ~</text>
+      <g font-size="26">
+        <text x="126" y="276">Brewster Flatwhisk ......... 4.5</text>
+        <text x="126" y="324">Cinnaroll Thursdough ...... 3.2</text>
+        <text x="126" y="372">Quinoa Mocha Spline ....... 6.0</text>
+        <text x="126" y="420">Sourdoh Espressoh ......... 5.7</text>
+        <text x="126" y="468">Granola Lattice Cake ...... 4.1</text>
+        <text x="126" y="516">Chai Chai Chaiwich ........ 6.8</text>
+        <text x="126" y="564">Matchamuffin Royale ....... 3.9</text>
+        <text x="126" y="612">Panini of Mystery ......... 9.0</text>
+        <text x="126" y="660">Scone (Theoretical) ....... 2.5</text>
+      </g>
+      <text x="400" y="760" font-size="28" text-anchor="middle" fill="#ffd77a">52 minutes</text>
+    </g>
+    <!-- right: 82 seconds, scribbles -->
+    <rect x="806" y="70" width="660" height="756" rx="6" fill="#5b3a20"/>
+    <rect x="828" y="92" width="616" height="712" fill="url(#board)"/>
+    <g filter="url(#rough)">
+      <text x="1136" y="168" font-size="58" text-anchor="middle">IMGEN WORKS</text>
+      <g fill="none" stroke="#f5f2e8" stroke-width="3.5" stroke-linecap="round" opacity="0.9">
+        <path d="M880 280 c30 -30 50 20 80 -4 s40 -20 70 6 s50 -14 80 -2 s40 10 66 -8"/>
+        <path d="M880 350 c20 -26 46 18 70 -6 s36 -10 64 4 s24 -24 50 -6"/>
+        <path d="M880 420 c26 -20 44 24 76 -4 s40 -18 66 8 s40 -12 84 -2"/>
+      </g>
+      <text x="1136" y="760" font-size="28" text-anchor="middle" fill="#ffd77a">82 seconds</text>
+    </g>
+  </g>
+</svg>

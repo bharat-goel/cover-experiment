@@ -1,0 +1,7 @@
+code edit seconds=3
+img2img strength=0.4 exit=0 seconds=49
+img2img strength=0.7 exit=0 seconds=70
+reprompt seed2 exit=0 seconds=61
+img2img strength=0.9 exit=0 seconds=126
+img2img strength=1.0 exit=0 seconds=111
+instruct strength=1.0 exit=0 seconds=298

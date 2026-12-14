@@ -1,0 +1,2 @@
+prompt: A countertop blender with its jar filled with colorful vitamin capsules, a few spilled on a wooden table beside a curling paper receipt.
+model: flux_2_klein_4b_q6p.ckpt  size: 1536x896  extra: --seed 1  time: 65s

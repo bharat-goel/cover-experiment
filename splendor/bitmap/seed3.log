@@ -1,0 +1,18 @@
+Models directory: ~/Models/drawthings
+
+[1A[KStarting... [ ] 0  %
+[1A[KProcessing... [ ] 5  %
+[1A[KProcessing... [ ] 15 %
+[1A[KSampling... 1 / 4 [ ] 5  %
+[1A[KSampling... 2 / 4 [ ] 24 %
+[1A[KSampling... 3 / 4 [ ] 44 %
+[1A[KSampling... 4 / 4 [█] 63 %
+[1A[KFinishing... [█] 82 %
+[1A[KFinishing... [█] 100%
+[1A[KGenerated [█] 100%
+Wrote: ~/code/cover-experiment/splendor/bitmap/seed3.png
+Generation timing:
+  Total generation time (including model loading): 52.73 s
+  Sampling step time (4 step(s)): avg 8.83 s, median 10.83 s
+imgen: 56s
+splendor/bitmap/seed3.png

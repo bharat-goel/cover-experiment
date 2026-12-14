@@ -7,7 +7,7 @@ I re-made the covers of three of my blog posts two ways from the same brief, and
 - **Bitmap arm:** FLUX.2 klein 4B (6-bit) through the Draw Things CLI, on a 24 GB M5 MacBook Air,
   1536×896, seeds 1–3.
 
-The question came from Simon Willison's argument that frontier text models now make better
+The question came from [Simon Willison's argument](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) that frontier text models now make better
 illustrations by writing code than image models make by generating pixels. This repo is a small,
 same-brief test of that claim. Run 2026-12-13/14.
 
